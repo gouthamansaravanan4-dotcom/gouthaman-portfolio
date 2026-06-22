@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gouthaman S — Aspiring Software Engineer | B.Tech IT student at PSVP Engineering College. Portfolio, projects, and contact.">
+  <meta name="keywords" content="Gouthaman S, software engineer, portfolio, B.Tech IT, web developer, Java">
+  <meta name="author" content="Gouthaman S">
+  <meta property="og:title" content="Gouthaman S | Developer Portfolio">
+  <meta property="og:description" content="Aspiring Software Engineer — B.Tech IT, CGPA 8.0, graduating 2028.">
+  <meta property="og:type" content="website">
+  <title>Gouthaman S | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <span class="loader-text">Loading</span>
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <div class="bg-glow"></div>
+  <div class="floating-icons" aria-hidden="true">
+    <span class="icon" style="--i:0">⚛</span>
+    <span class="icon" style="--i:1">▲</span>
+    <span class="icon" style="--i:2">{ }</span>
+    <span class="icon" style="--i:3">JS</span>
+    <span class="icon" style="--i:4">☁</span>
+    <span class="icon" style="--i:5">⌘</span>
+  </div>
+
+  <header class="nav glass">
+    <a href="#home" class="logo">GS<span class="accent">.</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="hero-tag">Open to internships &amp; opportunities</p>
+      <h1>Hi, I'm <span class="gradient-text">Gouthaman S</span></h1>
+      <p class="hero-role">I'm an <span id="typing"></span><span class="caret">|</span></p>
+      <p class="hero-desc">B.Tech Information Technology student passionate about building clean, reliable software.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="glass card">
+          <p>I'm an aspiring software engineer pursuing B.Tech in Information Technology at <strong>Prince Shri Venkateswara Padmavathy Engineering College</strong>. I enjoy solving problems with code — from web apps with JavaScript to core logic in Java.</p>
+          <ul class="about-details">
+            <li><span>Degree</span> B.Tech – Information Technology</li>
+            <li><span>College</span> PSVP Engineering College</li>
+            <li><span>Graduation</span> 2028 (Expected)</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="glass stat"><strong>8.0</strong><span>CGPA</span></div>
+          <div class="glass stat"><strong>2028</strong><span>Graduation</span></div>
+          <div class="glass stat"><strong>IT</strong><span>B.Tech Branch</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="glass skill-card">
+          <div class="skill-head"><span>HTML / CSS / JavaScript</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="glass skill-card">
+          <div class="skill-head"><span>Java</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="glass skill-card">
+          <div class="skill-head"><span>Data Structures</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="glass skill-card">
+          <div class="skill-head"><span>Web APIs &amp; Fetch</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-inner glass">
+            <span class="project-tag">Web App</span>
+            <h3>User Data Fetcher</h3>
+            <p>Fetches and displays user profiles from a REST API with dynamic card layout and loading states.</p>
+            <div class="project-stack"><span>HTML</span><span>CSS</span><span>Fetch API</span></div>
+            <a href="https://github.com/gouthamansaravanan4-dotcom" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-inner glass">
+            <span class="project-tag">Java</span>
+            <h3>Algorithm Programs</h3>
+            <p>Collection of Java programs covering arrays, rotation, largest element, and problem-solving patterns.</p>
+            <div class="project-stack"><span>Java</span><span>DSA</span><span>OOP</span></div>
+            <a href="https://github.com/gouthamansaravanan4-dotcom" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-inner glass">
+            <span class="project-tag">Portfolio</span>
+            <h3>Developer Portfolio</h3>
+            <p>Personal portfolio with glassmorphism UI, 3D cards, typing animation, and responsive design.</p>
+            <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/gouthamansaravanan4-dotcom" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-info">
+        <a href="mailto:gouthamansaravanan4@gmail.com" class="glass contact-card">
+          <span>Email</span>
+          <strong>gouthamansaravanan4@gmail.com</strong>
+        </a>
+        <a href="tel:+917550258023" class="glass contact-card">
+          <span>Phone</span>
+          <strong>+91 7550258023</strong>
+        </a>
+        <a href="https://www.linkedin.com/in/gouthaman-s-776633329" target="_blank" rel="noopener" class="glass contact-card">
+          <span>LinkedIn</span>
+          <strong>gouthaman-s-776633329</strong>
+        </a>
+      </div>
+      <form class="glass contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name">
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@email.com">
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required placeholder="Tell me about your project..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer glass">
+    <p>© 2026 Gouthaman S. Crafted with care.</p>
+    <div class="socials">
+      <a href="https://github.com/gouthamansaravanan4-dotcom" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      <a href="https://www.linkedin.com/in/gouthaman-s-776633329" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a>
+      <a href="mailto:gouthamansaravanan4@gmail.com" aria-label="Email">@</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
